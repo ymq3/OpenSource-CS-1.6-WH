@@ -1,0 +1,1 @@
+To make this work you need to use mingw to compile the files into an executable , the wallhack expects OpenGL render mode run it in windowed mode run the compiled exe file as administrator and it should work ( if it doesnt work it'sbecause the offsets for your version are not corresponding with the ones I put)
